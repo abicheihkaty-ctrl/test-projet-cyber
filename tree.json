@@ -1,0 +1,209 @@
+{
+  "max_depth": 5,
+  "feature_names": [
+    "length",
+    "entropy",
+    "digit_ratio",
+    "vowel_ratio",
+    "n_hyphens",
+    "max_consonant_run",
+    "tld_common"
+  ],
+  "importances": [
+    0.6157476378038179,
+    0.010918780927011177,
+    0.037994446620150495,
+    0.2318842942344456,
+    0.0,
+    0.015016154446167135,
+    0.08843868596840755
+  ],
+  "tree": {
+    "leaf": false,
+    "feature": 0,
+    "threshold": 12.5,
+    "gain": 0.41151782336504383,
+    "n": 960,
+    "left": {
+      "leaf": false,
+      "feature": 3,
+      "threshold": 0.19090909090909092,
+      "gain": 0.24487798808491879,
+      "n": 652,
+      "left": {
+        "leaf": true,
+        "class": 1,
+        "n": 54,
+        "proba": 1.0
+      },
+      "right": {
+        "leaf": false,
+        "feature": 0,
+        "threshold": 8.5,
+        "gain": 0.09736323469137453,
+        "n": 598,
+        "left": {
+          "leaf": false,
+          "feature": 5,
+          "threshold": 3.5,
+          "gain": 0.030252232185262032,
+          "n": 370,
+          "left": {
+            "leaf": false,
+            "feature": 3,
+            "threshold": 0.3875,
+            "gain": 0.012154416065073018,
+            "n": 367,
+            "left": {
+              "leaf": true,
+              "class": 0,
+              "n": 79,
+              "proba": 0.9746835443037974
+            },
+            "right": {
+              "leaf": true,
+              "class": 0,
+              "n": 288,
+              "proba": 1.0
+            }
+          },
+          "right": {
+            "leaf": false,
+            "feature": 5,
+            "threshold": 4.5,
+            "gain": 0.2516291673878229,
+            "n": 3,
+            "left": {
+              "leaf": true,
+              "class": 0,
+              "n": 2,
+              "proba": 0.5
+            },
+            "right": {
+              "leaf": true,
+              "class": 1,
+              "n": 1,
+              "proba": 1.0
+            }
+          }
+        },
+        "right": {
+          "leaf": false,
+          "feature": 6,
+          "threshold": 0.5,
+          "gain": 0.22657149334322713,
+          "n": 228,
+          "left": {
+            "leaf": false,
+            "feature": 1,
+            "threshold": 3.2646213021034693,
+            "gain": 0.15242055594126103,
+            "n": 57,
+            "left": {
+              "leaf": true,
+              "class": 1,
+              "n": 45,
+              "proba": 0.5555555555555556
+            },
+            "right": {
+              "leaf": true,
+              "class": 1,
+              "n": 12,
+              "proba": 1.0
+            }
+          },
+          "right": {
+            "leaf": false,
+            "feature": 2,
+            "threshold": 0.2361111111111111,
+            "gain": 0.08941798387361971,
+            "n": 171,
+            "left": {
+              "leaf": true,
+              "class": 0,
+              "n": 167,
+              "proba": 0.9401197604790419
+            },
+            "right": {
+              "leaf": true,
+              "class": 1,
+              "n": 4,
+              "proba": 1.0
+            }
+          }
+        }
+      }
+    },
+    "right": {
+      "leaf": false,
+      "feature": 0,
+      "threshold": 15.5,
+      "gain": 0.1074876833352092,
+      "n": 308,
+      "left": {
+        "leaf": false,
+        "feature": 3,
+        "threshold": 0.26969696969696966,
+        "gain": 0.1684879465844512,
+        "n": 121,
+        "left": {
+          "leaf": true,
+          "class": 1,
+          "n": 50,
+          "proba": 1.0
+        },
+        "right": {
+          "leaf": false,
+          "feature": 6,
+          "threshold": 0.5,
+          "gain": 0.26354272374318,
+          "n": 71,
+          "left": {
+            "leaf": false,
+            "feature": 0,
+            "threshold": 13.5,
+            "gain": 0.09123321517616911,
+            "n": 39,
+            "left": {
+              "leaf": true,
+              "class": 1,
+              "n": 18,
+              "proba": 0.8333333333333334
+            },
+            "right": {
+              "leaf": true,
+              "class": 1,
+              "n": 21,
+              "proba": 1.0
+            }
+          },
+          "right": {
+            "leaf": false,
+            "feature": 2,
+            "threshold": 0.1769230769230769,
+            "gain": 0.46691718668869947,
+            "n": 32,
+            "left": {
+              "leaf": true,
+              "class": 0,
+              "n": 24,
+              "proba": 0.8333333333333334
+            },
+            "right": {
+              "leaf": true,
+              "class": 1,
+              "n": 8,
+              "proba": 1.0
+            }
+          }
+        }
+      },
+      "right": {
+        "leaf": true,
+        "class": 1,
+        "n": 187,
+        "proba": 1.0
+      }
+    }
+  }
+}
